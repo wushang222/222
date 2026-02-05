@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第九食堂 - 营养健康之选</title>
+    <link rel="stylesheet" href="./css/3.css" type="text/css">
+    <!-- 引入 Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+    <!-- 引入 Font Awesome 图标库 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-btn">
+            <i class="fa fa-arrow-left" aria-hidden="true"></i> 返回首页
+        </a>
+        <!-- 页面内容 -->
+        <div class="page-content">
+            <h1>第九食堂 - 宿舍旁的健康选择</h1>
+            <p>
+                拥有三层的各种菜品，口味丰富，满足不同口味同学的需求，包容性强
+            </p>
+            <p>
+                靠近宿舍，出门不出几步即可到达，也可打包回宿舍，就餐享受双不误
+            </p>
+            <p>
+                食堂环境明亮通透，倡导光盘行动，让每一位师生在享受美食的同时，也能感受到健康生活的乐趣。
+            </p>
+
+            <!-- 特色菜品展示 - 添加模态框功能 -->
+            <div class="food-gallery">
+                <div class="food-item" data-modal-text="一家非常好吃的湖南菜，锅气十足，色香味俱全,可以给到夯">
+                    <img src="./images/5.3.jpg" alt="饭搭子湖南下饭菜">
+                    <h3>饭搭子湖南下饭菜</h3>
+                </div>
+                <div class="food-item" data-modal-text="用料丰富饼皮很薄，但是多吃容易腻，给到人上人">
+                    <img src="./images/5.1.jpg" alt="申向国卷饼">
+                    <h3>申向国卷饼</h3>
+                </div>
+                <div class="food-item" data-modal-text="味道非常淡,肉片尝起来浓浓的淀粉味，NPC">
+                    <img src="./images/5.jpg" alt="福鼎肉片">
+                    <h3>福鼎肉片</h3>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 商家窗口表格区域 -->
+        <div class="canteen-table">
+            <h2 class="table-title">营养套餐区商家窗口信息</h2>
+            <table class="window-table">
+                <thead>
+                    <tr>
+                        <th>商家名称</th>
+                        <th>窗口图片 (悬浮放大)</th>
+                        <th>位置</th>
+                        <th>美味程度</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- 商家1 -->
+                    <tr>
+                        <td>老碗面</td>
+                        <td><img src="./images/5.2.jpg" alt="老碗面窗口" class="zoom-img"></td>
+                        <td>九食堂一楼</td>
+                        <td class="table-rating">
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star-half-o" aria-hidden="true"></i>
+                            <i class="fa fa-star-o" aria-hidden="true"></i>
+                        </td>
+                    </tr>
+                    <!-- 商家2 -->
+                    <tr>
+                        <td>状元鸡米饭</td>
+                        <td><img src="./images/5.4.jpg" alt="状元鸡米饭窗口" class="zoom-img"></td>
+                        <td>九食堂二楼</td>
+                        <td class="table-rating">
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                             <i class="fa fa-star-o" aria-hidden="true"></i>
+                        </td>
+                    </tr>
+                    <!-- 商家3 -->
+                    <tr>
+                        <td>饭搭子湖南下饭菜</td>
+                        <td><img src="./images/5.3.jpg" alt="饭搭子湖南下饭菜窗口" class="zoom-img"></td>
+                        <td>九食堂二楼</td>
+                        <td class="table-rating">
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                        </td>
+                    </tr>
+                    <!-- 商家4 -->
+                    <tr>
+                        <td>福鼎肉片</td>
+                        <td><img src="./images/5.jpg" alt="福鼎肉片窗口" class="zoom-img"></td>
+                        <td>九食堂二楼</td>
+                        <td class="table-rating">
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star-o" aria-hidden="true"></i>
+                            <i class="fa fa-star-o" aria-hidden="true"></i>
+                            <i class="fa fa-star-o" aria-hidden="true"></i>
+                        </td>
+                    </tr>
+                    <!-- 商家5 -->
+                    <tr>
+                        <td>申向国卷饼</td>
+                        <td><img src="./images/5.1.jpg" alt="申向国卷饼窗口" class="zoom-img"></td>
+                        <td>九食堂二楼</td>
+                        <td class="table-rating">
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star" aria-hidden="true"></i>
+                            <i class="fa fa-star-o" aria-hidden="true"></i>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- 模态框 -->
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <img class="modal-img" src="" alt="Modal Image">
+            <div class="modal-text"></div>
+        </div>
+    </div>
+
+    <script>
+        // 获取模态框
+        var modal = document.getElementById("myModal");
+
+        // 获取模态框中的图片和文字元素
+        var modalImg = document.querySelector(".modal-img");
+        var modalText = document.querySelector(".modal-text");
+        // 获取所有食物项
+        var foodItems = document.querySelectorAll(".food-item");
+        // 为每个食物项添加点击事件
+        foodItems.forEach(function(item) {
+            item.addEventListener("click", function() {
+                modal.style.display = "block";
+                // 设置模态框中的图片源为点击图片的源
+                modalImg.src = this.querySelector("img").src;
+                // 设置模态框中的文字为data-modal-text属性的值
+                modalText.textContent = this.getAttribute("data-modal-text");
+            });
+        });
+
+        // 获取关闭按钮
+        var closeBtn = document.querySelector(".close");
+        // 关闭按钮点击事件
+        closeBtn.addEventListener("click", function() {
+            modal.style.display = "none";
+        });
+        // 点击模态框外部关闭模态框
+        window.addEventListener("click", function(event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        });
+    </script>
+</body>
+</html>

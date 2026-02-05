@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>民以食为天</title>
+    <link rel="stylesheet" href="./css/1.css" type="text/css">
+    <!-- 先引入 Font Awesome 图标库 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- 引入 Google Fonts 以获得更好的字体显示 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        .btn {
+            display: inline-block;
+            background-color: #ff7f50;
+            color: white ;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            font-size: 16px;
+            text-decoration: none;
+            border: none;
+            letter-spacing: 0.5px;
+        }
+        .btn:hover {
+            background-color: #ff6347; 
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(255, 127, 80, 0.2);
+        }
+        /* Logo样式 */
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px 0;
+            background-color: #fff8f0;
+            border-bottom: 1px solid #ffdab9;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: #d96c32;
+        }
+        
+        .logo-icon {
+            font-size: 2.5rem;
+            margin-right: 12px;
+            color: #ff7f50;
+        }
+        
+        .logo-text {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        
+        .logo-subtext {
+            font-size: 0.9rem;
+            color: #666;
+            margin-left: 8px;
+            font-style: italic;
+        }
+        
+        @media (max-width: 768px) {
+            .logo-text {
+                font-size: 1.5rem;
+            }
+            .logo-icon {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Logo区域 -->
+    <div class="logo-container">
+        <a href="#" class="logo">
+            <i class="fa fa-cutlery logo-icon" aria-hidden="true"></i>
+            <div>
+                <span class="logo-text">民以食为天</span>
+                <span class="logo-subtext">济大食堂指南</span>
+            </div>
+        </a>
+    </div>
+
+    <!-- 头部区域 - 名言+猫咪图片 -->
+    <header>
+        <div class="quote-container">
+            <!-- 左侧猫咪图片 -->
+            <img src="./images/2.png" alt="可爱猫咪" class="quote-cat">
+            <!-- 标题文字区域 -->
+            <div class="quote-text">
+                <h1 class="main-quote">民以食为天</h1>
+                <p class="quote-author">—— 《汉书·郦食其传》</p>
+            </div>
+            <!-- 右侧猫咪图片 -->
+            <img src="./images/3.png" alt="微笑猫咪" class="quote-cat">
+        </div>
+    </header>
+
+    <!-- 主体内容区域 -->
+    <section class="content">
+        <div class="container">
+            <h2>探索济大食堂</h2>
+            <p>探寻食堂中的美味，让你每天幸福感满满</p>
+            <a href="#canteen-gallery" class="btn">开始探索</a>
+        </div>
+    </section>
+
+    <!-- Bootstrap 轮播图区域 -->
+    <section id="canteen-gallery" class="carousel-section">
+        <div class="container">
+            <h2>食堂环境展示</h2>
+            <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <a href="index1.html" target="_blank" rel="noopener noreferrer">
+                            <img src="https://picsum.photos/id/292/1200/800" class="d-block w-100" alt="第一食堂">
+                        </a>
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>第八食堂 </h5>
+                            <p>提供各地特色小吃，品种丰富，口味正宗，是师生们课间加餐的热门选择。</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <a href="index2.html" target="_blank" rel="noopener noreferrer">
+                            <img src="https://picsum.photos/id/425/1200/800" class="d-block w-100" alt="第二食堂">
+                        </a>
+                        <div class="carousel-caption d-none d-md-block"><!--设备适应-->
+                            <h5>第九食堂</h5>
+                            <p>环境宽敞明亮，菜品种类丰富，靠近学生宿舍，懒人必吃</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚区域 -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 民以食为天. </p>
+        </div>
+    </footer>
+
+    <!-- 引入 Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
